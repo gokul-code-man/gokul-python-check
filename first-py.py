@@ -1,0 +1,1 @@
+print("Python is successfully configured in VS Code!")
